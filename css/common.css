@@ -1,19 +1,8 @@
-.body {
+body {
   font-family: 'Roboto', sans-serif;
   background-color: #fff;
+  color: #2e2f42;
 }
-.nav > ul {
-  list-style: none;
-}
-.address > ul {
-  list-style: none;
-}
-.features > ul {
-  list-style: none;
-}
-.team > ul {
-  list-style: none;
-}
-.portfolio > ul {
+ul {
   list-style: none;
 }

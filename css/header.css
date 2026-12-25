@@ -26,6 +26,9 @@
 .nav .link:active {
   color: #404bbf;
 }
+.nav .link:focus {
+  color: #404bbf;
+}
 .address .link {
   font-family: 'Roboto', sans-serif;
   font-weight: 400;
@@ -34,7 +37,11 @@
   letter-spacing: 0.02em;
   color: #434455;
   text-decoration: none;
+  font-style: normal;
 }
 .address .link:hover {
+  color: #404bbf;
+}
+.address .link:focus {
   color: #404bbf;
 }
